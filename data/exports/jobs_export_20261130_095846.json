@@ -1,0 +1,293 @@
+[
+  {
+    "title": "Senior Python Backend Engineer",
+    "company": "Apex Cloud Systems",
+    "location": "Remote, US",
+    "salary_raw": "$140,000 - $175,000 / year",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-20",
+    "description": "We are looking for a Senior Python Developer with strong expertise in FastAPI, PostgreSQL, and Docker.\n                You will design scalable microservices on AWS and optimize SQL queries for high-throughput APIs.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "AWS"
+    ],
+    "source_url": "https://example.com/jobs/101",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 140000.0,
+    "max_salary": 175000.0,
+    "avg_salary": 157500.0,
+    "currency": "USD",
+    "location_type": "Remote",
+    "matched_skills": [
+      "AWS",
+      "Docker",
+      "FastAPI",
+      "PostgreSQL",
+      "Python"
+    ],
+    "skills_count": 5,
+    "skills_str": "AWS, Docker, FastAPI, PostgreSQL, Python"
+  },
+  {
+    "title": "Python Data Engineer",
+    "company": "DataStream Analytics",
+    "location": "New York, NY (Hybrid)",
+    "salary_raw": "$125,000 - $155,000",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-22",
+    "description": "Join our big data team! Required skills: Python, Pandas, NumPy, and Kafka.\n                Experience building ETL pipelines and automated web scrapers with Celery and Redis.",
+    "tags": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Kafka",
+      "Redis"
+    ],
+    "source_url": "https://example.com/jobs/102",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 125000.0,
+    "max_salary": 155000.0,
+    "avg_salary": 140000.0,
+    "currency": "USD",
+    "location_type": "Hybrid",
+    "matched_skills": [
+      "Celery",
+      "Kafka",
+      "NumPy",
+      "Pandas",
+      "Python",
+      "Redis"
+    ],
+    "skills_count": 6,
+    "skills_str": "Celery, Kafka, NumPy, Pandas, Python, Redis"
+  },
+  {
+    "title": "Full Stack Python & Django Developer",
+    "company": "Fintech Innovations Inc",
+    "location": "San Francisco, CA",
+    "salary_raw": "$130,000 - $160,000 / yr",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-25",
+    "description": "Building secure financial web portals using Python, Django, REST API, and PostgreSQL.\n                Docker and CI/CD automation experience preferred.",
+    "tags": [
+      "Python",
+      "Django",
+      "REST API",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "source_url": "https://example.com/jobs/103",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 130000.0,
+    "max_salary": 160000.0,
+    "avg_salary": 145000.0,
+    "currency": "USD",
+    "location_type": "San Francisco, CA",
+    "matched_skills": [
+      "CI/CD",
+      "Django",
+      "Docker",
+      "PostgreSQL",
+      "Python",
+      "REST API"
+    ],
+    "skills_count": 6,
+    "skills_str": "CI/CD, Django, Docker, PostgreSQL, Python, REST API"
+  },
+  {
+    "title": "Junior Python Developer",
+    "company": "NextGen Software Labs",
+    "location": "Remote",
+    "salary_raw": "$75,000 - $95,000",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-26",
+    "description": "Great opportunity for early-career developers. Work with Python, Flask, Git, and Linux.\n                Write unit tests with PyTest and maintain RESTful web services.",
+    "tags": [
+      "Python",
+      "Flask",
+      "Git",
+      "Linux",
+      "PyTest"
+    ],
+    "source_url": "https://example.com/jobs/104",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 75000.0,
+    "max_salary": 95000.0,
+    "avg_salary": 85000.0,
+    "currency": "USD",
+    "location_type": "Remote",
+    "matched_skills": [
+      "Flask",
+      "Git",
+      "Linux",
+      "PyTest",
+      "Python"
+    ],
+    "skills_count": 5,
+    "skills_str": "Flask, Git, Linux, PyTest, Python"
+  },
+  {
+    "title": "Lead AI & Machine Learning Engineer",
+    "company": "NeuralWave AI",
+    "location": "Austin, TX",
+    "salary_raw": "$165,000 - $210,000 / year",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-24",
+    "description": "Develop predictive models and LLM microservices.\n                Core stack: Python, Machine Learning, PyTest, FastAPI, Docker, and Kubernetes on GCP.",
+    "tags": [
+      "Python",
+      "Machine Learning",
+      "FastAPI",
+      "Docker",
+      "Kubernetes"
+    ],
+    "source_url": "https://example.com/jobs/105",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 165000.0,
+    "max_salary": 210000.0,
+    "avg_salary": 187500.0,
+    "currency": "USD",
+    "location_type": "Austin, TX",
+    "matched_skills": [
+      "Docker",
+      "FastAPI",
+      "GCP",
+      "Kubernetes",
+      "Machine Learning",
+      "PyTest",
+      "Python"
+    ],
+    "skills_count": 7,
+    "skills_str": "Docker, FastAPI, GCP, Kubernetes, Machine Learning, PyTest, Python"
+  },
+  {
+    "title": "Python Automation & DevOps Specialist",
+    "company": "CloudBridge Global",
+    "location": "London, UK (Remote)",
+    "salary_raw": "Competitive",
+    "employment_type": "Contract",
+    "posted_date": "2026-11-27",
+    "description": "Automate cloud infrastructure and continuous deployment pipelines using Python scripting,\n                Linux, Docker, AWS, and CI/CD workflows.",
+    "tags": [
+      "Python",
+      "Linux",
+      "Docker",
+      "AWS",
+      "CI/CD"
+    ],
+    "source_url": "https://example.com/jobs/106",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": NaN,
+    "max_salary": NaN,
+    "avg_salary": NaN,
+    "currency": NaN,
+    "location_type": "Remote",
+    "matched_skills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Linux",
+      "Python"
+    ],
+    "skills_count": 5,
+    "skills_str": "AWS, CI/CD, Docker, Linux, Python"
+  },
+  {
+    "title": "Backend Software Engineer (FastAPI)",
+    "company": "Vanguard HealthTech",
+    "location": "Remote, US",
+    "salary_raw": "$115k - $145k",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-21",
+    "description": "Build HIPAA-compliant backend services using FastAPI, SQLAlchemy, and PostgreSQL.\n                Strong background with Redis caching and PyTest test-driven development.",
+    "tags": [
+      "FastAPI",
+      "Python",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "source_url": "https://example.com/jobs/107",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 115000.0,
+    "max_salary": 145000.0,
+    "avg_salary": 130000.0,
+    "currency": "USD",
+    "location_type": "Remote",
+    "matched_skills": [
+      "FastAPI",
+      "PostgreSQL",
+      "PyTest",
+      "Python",
+      "Redis",
+      "SQLAlchemy"
+    ],
+    "skills_count": 6,
+    "skills_str": "FastAPI, PostgreSQL, PyTest, Python, Redis, SQLAlchemy"
+  },
+  {
+    "title": "Python Web Scraper & Data Specialist",
+    "company": "MarketPulse Intelligence",
+    "location": "Chicago, IL",
+    "salary_raw": "$90,000 - $120,000",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-18",
+    "description": "Seeking a Python developer experienced with BeautifulSoup, Pandas, and SQLite/PostgreSQL.\n                Responsible for scheduled web crawlers, data cleaning, and CSV/JSON reporting.",
+    "tags": [
+      "Python",
+      "Pandas",
+      "PostgreSQL",
+      "Git"
+    ],
+    "source_url": "https://example.com/jobs/109",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 90000.0,
+    "max_salary": 120000.0,
+    "avg_salary": 105000.0,
+    "currency": "USD",
+    "location_type": "Chicago, IL",
+    "matched_skills": [
+      "Git",
+      "Pandas",
+      "PostgreSQL",
+      "Python"
+    ],
+    "skills_count": 4,
+    "skills_str": "Git, Pandas, PostgreSQL, Python"
+  },
+  {
+    "title": "Senior Cloud Platform Engineer",
+    "company": "SaaS Matrix",
+    "location": "Seattle, WA (Remote)",
+    "salary_raw": "$150,000 - $190,000",
+    "employment_type": "Full-time",
+    "posted_date": "2026-11-23",
+    "description": "Looking for senior Python engineers to architect Kubernetes platforms, AWS Lambda functions,\n                Docker containers, and CI/CD pipelines.",
+    "tags": [
+      "Python",
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "CI/CD"
+    ],
+    "source_url": "https://example.com/jobs/110",
+    "scraped_at": "2026-11-30 04:28:45",
+    "min_salary": 150000.0,
+    "max_salary": 190000.0,
+    "avg_salary": 170000.0,
+    "currency": "USD",
+    "location_type": "Remote",
+    "matched_skills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Python"
+    ],
+    "skills_count": 5,
+    "skills_str": "AWS, CI/CD, Docker, Kubernetes, Python"
+  }
+]
